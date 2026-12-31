@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TerrainDef ParentName="RaS_StoneBase">
+    <defName>RaSMoreRocks_Rough_Mashed_Ashlands_Basalt</defName>
+    <label>rough basalt</label>
+    <texturePath>Terrain/Surfaces/Rock/Mashed_Ashlands_BasaltRough</texturePath>
+    <color>(106,104,105)</color>
+    <costList>
+      <Mashed_Ashlands_ChunkBasalt>1</Mashed_Ashlands_ChunkBasalt>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_SmoothStoneBase">
+    <defName>RaSMoreRocks_Smoothed_Mashed_Ashlands_Basalt</defName>
+    <label>smooth basalt</label>
+    <texturePath>Terrain/Surfaces/Rock/Mashed_Ashlands_BasaltSmooth</texturePath>
+    <color>(106,104,105)</color>
+    <costList>
+      <Mashed_Ashlands_ChunkBasalt>1</Mashed_Ashlands_ChunkBasalt>
+    </costList>
+  </TerrainDef>
+</Defs>

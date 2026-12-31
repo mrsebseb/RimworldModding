@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TerrainDef ParentName="RaS_StoneBase">
+    <defName>RaSMoreRocks_Alpha_rough_GU_RoseQuartz</defName>
+    <label>rough rose quartz</label>
+    <color>(110,75,75)</color>
+    <costList>
+      <GU_ChunkRoseQuartz>1</GU_ChunkRoseQuartz>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_SmoothStoneBase">
+    <defName>RaSMoreRocks_Alpha_smooth_GU_RoseQuartz</defName>
+    <label>smooth rose quartz</label>
+    <color>(110,75,75)</color>
+    <costList>
+      <GU_ChunkRoseQuartz>1</GU_ChunkRoseQuartz>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_StoneBase">
+    <defName>RaSMoreRocks_Alpha_rough_AB_Cragstone</defName>
+    <label>rough cragstone</label>
+    <color>(36,35,40)</color>
+    <costList>
+      <AB_ChunkCragstone>1</AB_ChunkCragstone>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_SmoothStoneBase">
+    <defName>RaSMoreRocks_Alpha_smooth_AB_Cragstone</defName>
+    <label>smooth cragstone</label>
+    <color>(36,35,40)</color>
+    <costList>
+      <AB_ChunkCragstone>1</AB_ChunkCragstone>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_StoneBase">
+    <defName>RaSMoreRocks_Alpha_rough_AB_Obsidianstone</defName>
+    <label>rough onyxglass</label>
+    <color>(50,50,50)</color>
+    <costList>
+      <AB_ChunkObsidian>1</AB_ChunkObsidian>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_SmoothStoneBase">
+    <defName>RaSMoreRocks_Alpha_smooth_AB_Obsidianstone</defName>
+    <label>smooth onyxglass</label>
+    <color>(50,50,50)</color>
+    <costList>
+      <AB_ChunkObsidian>1</AB_ChunkObsidian>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_StoneBase">
+    <defName>RaSMoreRocks_Alpha_rough_AB_Mudstone</defName>
+    <label>rough mudstone</label>
+    <color>(41,35,31)</color>
+    <costList>
+      <AB_ChunkMudstone>1</AB_ChunkMudstone>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_SmoothStoneBase">
+    <defName>RaSMoreRocks_Alpha_smooth_AB_Mudstone</defName>
+    <label>smooth mudstone</label>
+    <color>(41,35,31)</color>
+    <costList>
+      <AB_ChunkMudstone>1</AB_ChunkMudstone>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_StoneBase">
+    <defName>RaSMoreRocks_Alpha_rough_AB_SlimeStone</defName>
+    <label>rough hardened slime</label>
+    <color>(45,66,36)</color>
+    <costList>
+      <AB_ChunkSlimeStone>1</AB_ChunkSlimeStone>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_SmoothStoneBase">
+    <defName>RaSMoreRocks_Alpha_smooth_AB_SlimeStone</defName>
+    <label>smooth hardened slime</label>
+    <color>(45,66,36)</color>
+    <costList>
+      <AB_ChunkSlimeStone>1</AB_ChunkSlimeStone>
+    </costList>
+  </TerrainDef>
+</Defs>

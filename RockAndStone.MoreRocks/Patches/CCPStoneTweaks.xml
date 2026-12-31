@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BlueGranite" and building/mineableThing="ChunkBlueGranite" and ../ThingDef[defName="ChunkBlueGranite"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="BlueGranite"]</xpath>
+          <value>
+            <designationCategory>Structure</designationCategory>
+            <designatorDropdown>Wall_Rock</designatorDropdown>
+            <drawStyleCategory>Walls</drawStyleCategory>
+            <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+            <uiIconColor>(108,122,135)</uiIconColor>
+            <replaceTags>
+              <li>Wall</li>
+            </replaceTags>
+            <costList>
+              <ChunkBlueGranite>1</ChunkBlueGranite>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="BlueGranite"]/statBases</xpath>
+          <value>
+            <WorkToBuild>500</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="BlueGranite"]/building</xpath>
+          <value>
+            <blueprintGraphicData>
+              <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+            </blueprintGraphicData>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="SmoothedBlueGranite"]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="SmoothedBlueGranite"]</xpath>
+            <value>
+              <designationCategory Inherit="False"/>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <TerrainDef ParentName="RaS_StoneBase">
+              <defName>RaSMoreRocks_Rough_CCP_BlueGranite</defName>
+              <label>rough blue granite</label>
+              <color>(108,122,135)</color>
+              <costList>
+                <ChunkBlueGranite>1</ChunkBlueGranite>
+              </costList>
+            </TerrainDef>
+            <TerrainDef ParentName="RaS_SmoothStoneBase">
+              <defName>RaSMoreRocks_Smoothed_CCP_BlueGranite</defName>
+              <label>smooth blue granite</label>
+              <color>(108,122,135)</color>
+              <costList>
+                <ChunkBlueGranite>1</ChunkBlueGranite>
+              </costList>
+            </TerrainDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="GreenMarble" and building/mineableThing="ChunkGreenMarble" and ../ThingDef[defName="ChunkGreenMarble"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="GreenMarble"]</xpath>
+          <value>
+            <designationCategory>Structure</designationCategory>
+            <designatorDropdown>Wall_Rock</designatorDropdown>
+            <drawStyleCategory>Walls</drawStyleCategory>
+            <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+            <uiIconColor>(130,145,110)</uiIconColor>
+            <replaceTags>
+              <li>Wall</li>
+            </replaceTags>
+            <costList>
+              <ChunkGreenMarble>1</ChunkGreenMarble>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="GreenMarble"]/statBases</xpath>
+          <value>
+            <WorkToBuild>500</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="GreenMarble"]/building</xpath>
+          <value>
+            <blueprintGraphicData>
+              <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+            </blueprintGraphicData>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="SmoothedGreenMarble"]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="SmoothedGreenMarble"]</xpath>
+            <value>
+              <designationCategory Inherit="False"/>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <TerrainDef ParentName="RaS_StoneBase">
+              <defName>RaSMoreRocks_Rough_CCP_GreenMarble</defName>
+              <label>rough green marble</label>
+              <color>(130,145,110)</color>
+              <costList>
+                <ChunkGreenMarble>1</ChunkGreenMarble>
+              </costList>
+            </TerrainDef>
+            <TerrainDef ParentName="RaS_SmoothStoneBase">
+              <defName>RaSMoreRocks_Smoothed_CCP_GreenMarble</defName>
+              <label>smooth green marble</label>
+              <color>(130,145,110)</color>
+              <costList>
+                <ChunkGreenMarble>1</ChunkGreenMarble>
+              </costList>
+            </TerrainDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="PinkMarble" and building/mineableThing="ChunkPinkMarble" and ../ThingDef[defName="ChunkPinkMarble"]]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="PinkMarble"]</xpath>
+          <value>
+            <designationCategory>Structure</designationCategory>
+            <designatorDropdown>Wall_Rock</designatorDropdown>
+            <drawStyleCategory>Walls</drawStyleCategory>
+            <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+            <uiIconColor>(255,235,255)</uiIconColor>
+            <replaceTags>
+              <li>Wall</li>
+            </replaceTags>
+            <costList>
+              <ChunkPinkMarble>1</ChunkPinkMarble>
+            </costList>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="PinkMarble"]/statBases</xpath>
+          <value>
+            <WorkToBuild>500</WorkToBuild>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="PinkMarble"]/building</xpath>
+          <value>
+            <blueprintGraphicData>
+              <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+            </blueprintGraphicData>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="SmoothedPinkMarble"]</xpath>
+          <match Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="SmoothedPinkMarble"]</xpath>
+            <value>
+              <designationCategory Inherit="False"/>
+            </value>
+          </match>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <TerrainDef ParentName="RaS_StoneBase">
+              <defName>RaSMoreRocks_Rough_CCP_PinkMarble</defName>
+              <label>rough pink marble</label>
+              <color>(255,235,255)</color>
+              <costList>
+                <ChunkPinkMarble>1</ChunkPinkMarble>
+              </costList>
+            </TerrainDef>
+            <TerrainDef ParentName="RaS_SmoothStoneBase">
+              <defName>RaSMoreRocks_Smoothed_CCP_PinkMarble</defName>
+              <label>smooth pink marble</label>
+              <color>(255,235,255)</color>
+              <costList>
+                <ChunkPinkMarble>1</ChunkPinkMarble>
+              </costList>
+            </TerrainDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

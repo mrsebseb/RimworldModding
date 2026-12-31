@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModMetaData>
+  <name>Rock and Stone: More Rocks</name>
+  <packageId>RockAndStone.MoreRocks</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Build rock walls, rough floors and smooth floors with one matching chunk. Supports Alpha Biomes, Mashed's Ashlands, Gulden Biome and CCP's Stone Tweaks.</description>
+  <modDependencies>
+    <li>
+      <packageId>Teok25.Rock.And.Stone</packageId>
+      <displayName>Rock and Stone</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2432348514</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Teok25.Rock.And.Stone</li>
+    <li>SirMashedPotato.Ashlands</li>
+    <li>pphhyy.GuldenNew</li>
+    <li>sarg.alphabiomes</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>RockAndStone.MoreRocks.AlphaBiomes</li>
+  </incompatibleWith>
+</ModMetaData>

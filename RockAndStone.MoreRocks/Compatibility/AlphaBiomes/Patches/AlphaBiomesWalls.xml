@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="GU_RoseQuartz"]</xpath>
+    <value>
+      <designationCategory>Structure</designationCategory>
+      <designatorDropdown>Wall_Rock</designatorDropdown>
+      <drawStyleCategory>Walls</drawStyleCategory>
+      <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+      <uiIconColor>(110,75,75)</uiIconColor>
+      <replaceTags>
+        <li>Wall</li>
+      </replaceTags>
+      <costList>
+        <GU_ChunkRoseQuartz>1</GU_ChunkRoseQuartz>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="GU_RoseQuartz"]/statBases</xpath>
+    <value>
+      <WorkToBuild>500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="GU_RoseQuartz"]/building</xpath>
+    <value>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="GU_SmoothedQuartz"]</xpath>
+    <value>
+      <designationCategory Inherit="False"/>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Cragstone"]</xpath>
+    <value>
+      <designationCategory>Structure</designationCategory>
+      <designatorDropdown>Wall_Rock</designatorDropdown>
+      <drawStyleCategory>Walls</drawStyleCategory>
+      <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+      <uiIconColor>(36,35,40)</uiIconColor>
+      <replaceTags>
+        <li>Wall</li>
+      </replaceTags>
+      <costList>
+        <AB_ChunkCragstone>1</AB_ChunkCragstone>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Cragstone"]/statBases</xpath>
+    <value>
+      <WorkToBuild>500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Cragstone"]/building</xpath>
+    <value>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_SmoothedCragstone"]</xpath>
+    <value>
+      <designationCategory Inherit="False"/>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Obsidianstone"]</xpath>
+    <value>
+      <designationCategory>Structure</designationCategory>
+      <designatorDropdown>Wall_Rock</designatorDropdown>
+      <drawStyleCategory>Walls</drawStyleCategory>
+      <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+      <uiIconColor>(50,50,50)</uiIconColor>
+      <replaceTags>
+        <li>Wall</li>
+      </replaceTags>
+      <costList>
+        <AB_ChunkObsidian>1</AB_ChunkObsidian>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Obsidianstone"]/statBases</xpath>
+    <value>
+      <WorkToBuild>500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Obsidianstone"]/building</xpath>
+    <value>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_SmoothedObsidian"]</xpath>
+    <value>
+      <designationCategory Inherit="False"/>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Mudstone"]</xpath>
+    <value>
+      <designationCategory>Structure</designationCategory>
+      <designatorDropdown>Wall_Rock</designatorDropdown>
+      <drawStyleCategory>Walls</drawStyleCategory>
+      <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+      <uiIconColor>(41,35,31)</uiIconColor>
+      <replaceTags>
+        <li>Wall</li>
+      </replaceTags>
+      <costList>
+        <AB_ChunkMudstone>1</AB_ChunkMudstone>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Mudstone"]/statBases</xpath>
+    <value>
+      <WorkToBuild>500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_Mudstone"]/building</xpath>
+    <value>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_SmoothedMudstone"]</xpath>
+    <value>
+      <designationCategory Inherit="False"/>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_SlimeStone"]</xpath>
+    <value>
+      <designationCategory>Structure</designationCategory>
+      <designatorDropdown>Wall_Rock</designatorDropdown>
+      <drawStyleCategory>Walls</drawStyleCategory>
+      <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+      <uiIconColor>(45,66,36)</uiIconColor>
+      <replaceTags>
+        <li>Wall</li>
+      </replaceTags>
+      <costList>
+        <AB_ChunkSlimeStone>1</AB_ChunkSlimeStone>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_SlimeStone"]/statBases</xpath>
+    <value>
+      <WorkToBuild>500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_SlimeStone"]/building</xpath>
+    <value>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AB_SmoothedSlimeStone"]</xpath>
+    <value>
+      <designationCategory Inherit="False"/>
+    </value>
+  </Operation>
+</Patch>

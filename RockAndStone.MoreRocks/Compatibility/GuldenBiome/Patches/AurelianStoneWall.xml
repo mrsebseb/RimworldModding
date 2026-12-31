@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AurelianStone"]</xpath>
+    <value>
+      <designationCategory>Structure</designationCategory>
+      <designatorDropdown>Wall_Rock</designatorDropdown>
+      <drawStyleCategory>Walls</drawStyleCategory>
+      <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+      <uiIconColor>(174,154,118)</uiIconColor>
+      <replaceTags>
+        <li>Wall</li>
+      </replaceTags>
+      <costList>
+        <ChunkAurelianStone>1</ChunkAurelianStone>
+      </costList>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AurelianStone"]/statBases</xpath>
+    <value>
+      <WorkToBuild>500</WorkToBuild>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AurelianStone"]/building</xpath>
+    <value>
+      <blueprintGraphicData>
+        <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+      </blueprintGraphicData>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="SmoothedAurelianStone"]</xpath>
+    <value>
+      <designationCategory Inherit="False"/>
+    </value>
+  </Operation>
+</Patch>

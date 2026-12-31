@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <TerrainDef ParentName="RaS_StoneBase">
+    <defName>RaSMoreRocks_Rough_Gulden_AurelianStone</defName>
+    <label>rough aurelian stone</label>
+    <color>(174,154,118)</color>
+    <costList>
+      <ChunkAurelianStone>1</ChunkAurelianStone>
+    </costList>
+  </TerrainDef>
+  <TerrainDef ParentName="RaS_SmoothStoneBase">
+    <defName>RaSMoreRocks_Smoothed_Gulden_AurelianStone</defName>
+    <label>smooth aurelian stone</label>
+    <color>(174,154,118)</color>
+    <costList>
+      <ChunkAurelianStone>1</ChunkAurelianStone>
+    </costList>
+  </TerrainDef>
+</Defs>

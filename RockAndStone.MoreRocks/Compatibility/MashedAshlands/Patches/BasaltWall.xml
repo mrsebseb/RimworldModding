@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Mashed_Ashlands_Basalt"]</xpath>
+    <value>
+      <designationCategory>Structure</designationCategory>
+      <designatorDropdown>Wall_Rock</designatorDropdown>
+      <drawStyleCategory>Walls</drawStyleCategory>
+      <uiIconPath>Things/Building/Custom/Rock_MenuIcon</uiIconPath>
+      <uiIconColor>(106,104,105)</uiIconColor>
+      <replaceTags>
+        <li>Wall</li>
+      </replaceTags>
+      <costList>
+        <Mashed_Ashlands_ChunkBasalt>1</Mashed_Ashlands_ChunkBasalt>
+      </costList>
+      <statBases>
+        <WorkToBuild>500</WorkToBuild>
+      </statBases>
+      <building>
+        <blueprintGraphicData>
+          <texPath>Things/Building/Custom/Rock_Blueprint_Atlas</texPath>
+        </blueprintGraphicData>
+      </building>
+    </value>
+  </Operation>
+</Patch>

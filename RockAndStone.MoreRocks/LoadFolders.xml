@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<loadFolders>
+  <v1.7>
+    <li>/</li>
+    <li IfModActive="SirMashedPotato.Ashlands">Compatibility/MashedAshlands</li>
+    <li IfModActive="pphhyy.GuldenNew">Compatibility/GuldenBiome</li>
+    <li IfModActive="sarg.alphabiomes">Compatibility/AlphaBiomes</li>
+  </v1.7>
+</loadFolders>
