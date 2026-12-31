@@ -18,3 +18,7 @@ When upgrading, replace the old RockAndStone.MoreRocks folder and disable the se
 | Alpha Biomes | Rose quartz, cragstone, onyxglass, mudstone, hardened slime |
 
 CCP support uses the public rock definitions and fixed colors. Customized color settings may differ.
+
+## Tidy Tabs
+
+[Diagnostic preview 0.0.1](https://github.com/mrsebseb/RimworldModding/releases/tag/tidy-tabs-v0.0.1) for RimWorld 1.7 logs humanlike pawn profiles and inspection tabs. See the [testing and build instructions](TidyTabs/README.md).

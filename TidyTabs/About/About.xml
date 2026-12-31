@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Tidy Tabs</name>
+  <author>mrsebseb</author>
+  <packageId>mrsebseb.TidyTabs</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>0.0.1</modVersion>
+  <loadAfter>
+    <li>Jaxe.RimHUD</li>
+    <li>Orion.Hospitality</li>
+  </loadAfter>
+  <description>Diagnostic preview. Select one humanlike pawn to log their profile and inspection tabs. Search the game log for [Tidy Tabs]. Tab layout controls are planned for later versions.</description>
+</ModMetaData>
